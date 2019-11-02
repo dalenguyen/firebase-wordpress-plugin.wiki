@@ -1,1 +1,1 @@
-Welcome to the firebase-wordpress-plugin wiki!
+I will update tutorials on how to use this plugin.
